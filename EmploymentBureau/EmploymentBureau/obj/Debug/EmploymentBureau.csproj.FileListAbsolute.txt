@@ -1,0 +1,15 @@
+C:\Users\donli\source\repos\EmploymentBureau\EmploymentBureau\bin\Debug\EmploymentBureau.exe.config
+C:\Users\donli\source\repos\EmploymentBureau\EmploymentBureau\bin\Debug\EmploymentBureau.exe
+C:\Users\donli\source\repos\EmploymentBureau\EmploymentBureau\bin\Debug\EmploymentBureau.pdb
+C:\Users\donli\source\repos\EmploymentBureau\EmploymentBureau\obj\Debug\EmploymentBureau.csproj.AssemblyReference.cache
+C:\Users\donli\source\repos\EmploymentBureau\EmploymentBureau\obj\Debug\MainWindow.g.cs
+C:\Users\donli\source\repos\EmploymentBureau\EmploymentBureau\obj\Debug\App.g.cs
+C:\Users\donli\source\repos\EmploymentBureau\EmploymentBureau\obj\Debug\EmploymentBureau_MarkupCompile.cache
+C:\Users\donli\source\repos\EmploymentBureau\EmploymentBureau\obj\Debug\EmploymentBureau_MarkupCompile.lref
+C:\Users\donli\source\repos\EmploymentBureau\EmploymentBureau\obj\Debug\MainWindow.baml
+C:\Users\donli\source\repos\EmploymentBureau\EmploymentBureau\obj\Debug\EmploymentBureau.g.resources
+C:\Users\donli\source\repos\EmploymentBureau\EmploymentBureau\obj\Debug\EmploymentBureau.Properties.Resources.resources
+C:\Users\donli\source\repos\EmploymentBureau\EmploymentBureau\obj\Debug\EmploymentBureau.csproj.GenerateResource.cache
+C:\Users\donli\source\repos\EmploymentBureau\EmploymentBureau\obj\Debug\EmploymentBureau.csproj.CoreCompileInputs.cache
+C:\Users\donli\source\repos\EmploymentBureau\EmploymentBureau\obj\Debug\EmploymentBureau.exe
+C:\Users\donli\source\repos\EmploymentBureau\EmploymentBureau\obj\Debug\EmploymentBureau.pdb
